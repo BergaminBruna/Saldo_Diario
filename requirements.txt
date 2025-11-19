@@ -1,0 +1,6 @@
+pandas
+openpyxl
+aiohttp
+asyncio
+gspread
+xlwings

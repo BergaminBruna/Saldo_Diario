@@ -1,0 +1,17 @@
+# Ambiente virtual
+.venv/
+__pycache__/
+
+# Variáveis sensíveis
+.env
+
+# Chaves Google Cloud / Credenciais
+*.json
+
+# Build / executáveis
+dist/
+build/
+
+# Arquivos temporários
+*.exe
+
